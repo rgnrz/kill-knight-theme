@@ -1,0 +1,29 @@
+{
+  "name": "kill-knight-theme",
+  "displayName": "Kill Knight Theme",
+  "description": "Kill Knight Theme Steam Game",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.118.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "yaropolk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/yaropolk-color-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "[yaropolk]": {
+        "editor.fontFamily": "JetBrains Mono",
+        "editor.fontLigatures": true,
+        "editor.fontSize": 14,
+        "editor.lineHeight": 20
+      }
+    }
+  }
+}
